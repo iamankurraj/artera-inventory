@@ -1,0 +1,31 @@
+.env
+*.log
+__pycache__/
+node_modules/
+dist/
+build/
+*.sqlite
+*.db
+venv/
+.env
+__pycache__/
+
+# env
+.env
+venv/
+__pycache__/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+# database scripts (will add later when schema is exported)
+db/
+# runtime / local data
+app/data/
+# large media files
+static/assets/*.mp4
+static/assets/*.mp4
+static/assets/video1.mp4
